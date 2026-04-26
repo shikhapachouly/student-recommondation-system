@@ -1,0 +1,14 @@
+I am a PhD student and I have dataset at C:\repos-personal\shikhapachouly\student-recommondation\dataset\student-dataset.csv
+These are my objectives:
+To propose multi objective performance prediction model for students using Explainable Artificial Intelligence.
+To design and implement recommendation system for enhancing the performance of students.
+To compare the outcomes of above contribution and validate the findings.
+
+So we need to comeup with a plan to achieve these objectives.
+SOme base AI technique for bench marking, then som eliterature review to see what are they achieving , and then our proposal 
+and show case how it is rectifying the problem, and a better solution and adding value in the state of the art knowledge.
+Why we are doing this is to publish paper in a good journal. So need proper methodology, proper validation, proper evaluation.
+Also need enough diagrams, analysis, graphs, tables, etc.
+So you also need to write a proper paper , including all of the above.
+
+
